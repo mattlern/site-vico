@@ -55,7 +55,7 @@ const CONTENT = {
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
 // Pour en changer : printf '%s' 'nouveau' | shasum -a 256
-const PASS_HASH = '02d41ca976c086b85b8c67d957cc152c00fc6c601a2006fa8b85b32b08891c95';
+const PASS_HASH = '44c91676b2c1d84f18a2d1a0c4cee6ce74c8f6532017efae87a351c8f1d3f319';
 
 // Compte à rebours gravé sur la plaque, jusqu'au retour : J−n, puis « Jour J » le 2 janvier
 const RETURN_ISO = '2027-01-02';
