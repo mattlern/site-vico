@@ -8,7 +8,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 
 /* =========================================================
-   Réglages et données (provisoires pour l'essai)
+   Réglages et données
    ========================================================= */
 const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // Aperçu (tous les tiroirs ouverts, mémoire à part) : seulement avec la clé, ?preview=lutin-7319
@@ -54,10 +54,10 @@ const CONTENT = {
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
-// Provisoire : « calendrier ». Pour en changer : printf '%s' 'nouveau' | shasum -a 256
-const PASS_HASH = 'c351ed9732734cb2c1236b68571f9dd40329c5db10db7c93496d08e78a2c9aca';
+// Pour en changer : printf '%s' 'nouveau' | shasum -a 256
+const PASS_HASH = '02d41ca976c086b85b8c67d957cc152c00fc6c601a2006fa8b85b32b08891c95';
 
-// Compte à rebours gravé sur la plaque, jusqu'au retour (formulation provisoire, à choisir)
+// Compte à rebours gravé sur la plaque, jusqu'au retour : J−n, puis « Jour J » le 2 janvier
 const RETURN_ISO = '2027-01-02';
 const countdownText = days => (days > 0 ? `J−${days}` : 'Jour J');
 
