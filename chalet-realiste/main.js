@@ -51,6 +51,10 @@ const CONTENT = {
   18: { photo: 'photos/18.jpg', focus: [.5, .45], message: "Une journée de fruits sculptés chez Grolet… j'espère que tu n'es pas trop épuisée : ce soir, dors comme ça, bien lovée." },
   19: { photo: 'photos/19.jpg', focus: [.5, .36], message: "Ce câlin-là, on aurait pu le refaire en vrai : il suffisait de venir à Lyon… je dis ça, je tire la langue, et je me tais." },
   20: { photo: 'photos/20.jpg', fit: 'contain', zoom: 1.35, focus: [.5, .42], message: "La messe au matin, la moto avec Cri-Cri : quel dimanche béni ! Profite bien de ta famille… et glisse une prière pour moi aussi 😉" },
+  21: { photo: 'photos/21.jpg', fit: 'contain', zoom: 1.3, focus: [.5, .56], message: "Le grand bleu, le soleil, le bateau qui se balance… et toi endormie sur moi : le meilleur oreiller de France, avoue-le, quelle chance !" },
+  22: { photo: 'photos/22.jpg', focus: [.5, .6], message: "Dernier dodo blottis l'un contre l'autre… demain, la vraie séparation commence : serre-moi fort, fais le plein de câlins d'avance." },
+  23: { photo: 'photos/23.jpg', focus: [.5, .45], message: "On range cette moue boudeuse, même sous un ciel en feu ! Je sais, sans moi ta vie est fade… mais tu vas y arriver : courage, encore un peu." },
+  24: { photo: 'photos/24.jpg', focus: [.5, .33], message: "Au lit pas trop tard, mon bébé, même si c'est le réveillon : demain c'est Noël, sois bien réveillée… pour les cadeaux et les chansons !" },
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
