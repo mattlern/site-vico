@@ -55,6 +55,7 @@ const CONTENT = {
   22: { photo: 'photos/22.jpg', focus: [.5, .6], message: "Dernier dodo blottis l'un contre l'autre… demain, la vraie séparation commence : serre-moi fort, fais le plein de câlins d'avance." },
   23: { photo: 'photos/23.jpg', focus: [.5, .45], message: "On range cette moue boudeuse, même sous un ciel en feu ! Je sais, sans moi ta vie est fade… mais tu vas y arriver : courage, encore un peu." },
   24: { photo: 'photos/24.jpg', focus: [.5, .33], message: "Au lit pas trop tard, mon bébé, même si c'est le réveillon : demain c'est Noël, sois bien réveillée… pour les cadeaux et les chansons !" },
+  25: { photo: 'photos/25.jpg', focus: [.5, .45], message: "Joyeux Noël, mon cœur ! Voilà ton cadeau : un dossier de moi, en marinière dans la neige… classé top secret, et rien qu'à toi." },
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
