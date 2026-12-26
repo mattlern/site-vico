@@ -56,6 +56,10 @@ const CONTENT = {
   23: { photo: 'photos/23.jpg', focus: [.5, .45], message: "On range cette moue boudeuse, même sous un ciel en feu ! Je sais, sans moi ta vie est fade… mais tu vas y arriver : courage, encore un peu." },
   24: { photo: 'photos/24.jpg', focus: [.5, .33], message: "Au lit pas trop tard, mon bébé, même si c'est le réveillon : demain c'est Noël, sois bien réveillée… pour les cadeaux et les chansons !" },
   25: { photo: 'photos/25.jpg', focus: [.5, .45], message: "Joyeux Noël, mon cœur ! Voilà ton cadeau : un dossier de moi, en marinière dans la neige… classé top secret, et rien qu'à toi." },
+  26: { photo: 'photos/26.jpg', focus: [.5, .38], message: "Casque rose, bottes de pluie et ton fidèle destrier… Profite bien de tes gros cadeaux, et déballe-les au galop, sans t'arrêter !" },
+  27: { photo: 'photos/27.jpg', focus: [.5, .6], message: "Ventre bien rond, sourire au soleil : j'espère que tu as bien profité des fêtes… mais pas trop, garde de la place pour la galette !" },
+  28: { photo: 'photos/28.jpg', focus: [.5, .45], message: "Les cheveux mouillés, ce petit sourire coquin… Quelle bouille d'amour, déjà toute petite : j'en craque, et ça ne date pas de demain." },
+  29: { photo: 'photos/29.jpg', zoom: 1.06, focus: [.53, .4], message: "La moitié de cette photo est parfaite : c'est toi, toute blonde et toute mignonne… Le seul souci, c'est le garçon : tu t'es trompée de bonhomme !" },
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
