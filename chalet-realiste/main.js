@@ -60,6 +60,7 @@ const CONTENT = {
   27: { photo: 'photos/27.jpg', focus: [.5, .6], message: "Ventre bien rond, sourire au soleil : j'espère que tu as bien profité des fêtes… mais pas trop, garde de la place pour la galette !" },
   28: { photo: 'photos/28.jpg', focus: [.5, .45], message: "Les cheveux mouillés, ce petit sourire coquin… Quelle bouille d'amour, déjà toute petite : j'en ***que." },
   29: { photo: 'photos/29.jpg', zoom: 1.06, focus: [.53, .4], message: "La moitié de cette photo est parfaite… Le seul souci, c'est le garçon : tu t'es trompée de bonhomme !" },
+  30: { photo: 'photos/30.jpg', fit: 'contain', zoom: 1.2, focus: [.5, .47], message: "Du rose du casque jusqu'aux gants… et après, c'est ma tenue de ski qu'on juge ! Trop hâte de voir la tienne, même en luge." },
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
