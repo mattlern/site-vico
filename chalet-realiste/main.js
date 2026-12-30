@@ -61,6 +61,9 @@ const CONTENT = {
   28: { photo: 'photos/28.jpg', focus: [.5, .45], message: "Les cheveux mouillés, ce petit sourire coquin… Quelle bouille d'amour, déjà toute petite : j'en ***que." },
   29: { photo: 'photos/29.jpg', zoom: 1.06, focus: [.53, .4], message: "La moitié de cette photo est parfaite… Le seul souci, c'est le garçon : tu t'es trompée de bonhomme !" },
   30: { photo: 'photos/30.jpg', fit: 'contain', zoom: 1.2, focus: [.5, .47], message: "Du rose du casque jusqu'aux gants… et après, c'est ma tenue de ski qu'on juge ! Trop hâte de voir la tienne, même en luge." },
+  31: { photo: 'photos/31.jpg', fit: 'contain', zoom: 1.2, focus: [.5, .52], message: "Dernier soir de l'année : j'espère une tenue un peu plus stylée… Le sweat à capuche, c'est non, surtout pour le réveillon !" },
+  1: { photo: 'photos/1.jpg', focus: [.5, .52], message: "Premier jour de l'année, on reprend les mauvaises habitudes : aujourd'hui, c'est pâtes instantanées ! Bonne année, mon cœur." },
+  2: { photo: 'photos/2.jpg', focus: [.5, .45], message: "Jour J : aujourd'hui, c'est le ski ! J'espère juste que tu auras un peu plus de dents… pour me sourire en descendant." },
 };
 
 // Mot de passe : on ne garde que son empreinte SHA-256 (en minuscules, sans accents).
